@@ -2,6 +2,7 @@ import './App.css'
 import Navigation from "./components/Navigation.jsx";
 import Body from "./components/Body.jsx";
 import {useState} from "react";
+import {ShmitterContext} from "./utils/context.js";
 
 function App() {
     const [user, setUser] = useState({
@@ -20,8 +21,10 @@ function App() {
 
     return (
         <div className="app">
-            <Navigation user={user} changeAvatar={changeAvatar}/>
-            <Body user={user} stats={stats} changeAvatar={changeAvatar}/>
+            <ShmitterContext value={{ user,  changeAvatar, stats}}>
+                <Navigation />
+                <Body/>
+            </ShmitterContext>
 
         </div>
     )

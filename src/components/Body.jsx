@@ -4,7 +4,7 @@ import Content from "./Content.jsx";
 const Body = ({user,stats,changeAvatar}) => {
     return (
         <div className={'body'}>
-            <Sidebar changeAvatar={changeAvatar} user={user} stats={stats}/>
+            <Sidebar/>
             <Content/>
         </div>
     );
