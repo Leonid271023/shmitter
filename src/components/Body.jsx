@@ -1,7 +1,7 @@
 import Sidebar from "./Sidebar.jsx";
 import Content from "./Content.jsx";
 
-const Body = ({user,stats,changeAvatar}) => {
+const Body = () => {
     return (
         <div className={'body'}>
             <Sidebar/>
